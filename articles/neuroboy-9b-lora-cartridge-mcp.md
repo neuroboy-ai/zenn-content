@@ -16,6 +16,7 @@ published: true
 
 - 日本語MCPガイド: https://neuroboy.ai/ja/mcp-guide
 - 16GB Mac オフライン版: https://neuroboy.ai/ja/local-ai
+- 無料ツール（DCF企業価値評価 / XRPL AMMシミュレーター）: https://neuroboy.ai/ja/tools/dcf-sensitivity / https://neuroboy.ai/ja/tools/xrpl-amm-simulator
 - ブラウザで無料体験（登録不要）: https://neuroboy.ai/?utm_source=zenn
 
 ## Claude Code から10秒で試す
